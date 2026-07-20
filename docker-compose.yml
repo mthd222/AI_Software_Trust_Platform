@@ -1,0 +1,19 @@
+services:
+  preflight:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      # optional — enables the "Generate AI fix plan" feature
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+    volumes:
+      - preflight-data:/app/data
+    restart: unless-stopped
+    read_only: true
+    tmpfs:
+      - /tmp
+    security_opt:
+      - no-new-privileges:true
+
+volumes:
+  preflight-data:

@@ -1,0 +1,12 @@
+{
+  "name": "acme-ai-saas-demo",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "express": "4.17.1",
+    "cors": "2.8.5",
+    "lodash": "4.17.15",
+    "minimist": "1.2.0",
+    "jsonwebtoken": "8.5.1"
+  }
+}

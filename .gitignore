@@ -1,0 +1,19 @@
+# dependencies / build
+node_modules/
+.next/
+out/
+
+# runtime data (scan reports)
+data/
+
+# env — never commit live configuration (including demo .env with placeholder values)
+.env
+.env.local
+.env.production
+!.env.example
+!samples/vulnerable-demo/.env.example
+
+# misc
+*.log
+.DS_Store
+tsconfig.tsbuildinfo
